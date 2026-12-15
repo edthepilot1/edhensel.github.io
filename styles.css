@@ -685,3 +685,9 @@ h1, h2, h3, h4 {
   .chart-feature { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 @media (max-width: 480px) { .charts-band__thumbs img { width: 120px; } }
+
+/* ========== Dec 2026 round 2: language-page title as h1, price note ========== */
+.book-showcase__info h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: .3rem; color: var(--color-cream); }
+.price-note { font-size: .88rem; color: rgba(253, 246, 236, .75); margin-top: .9rem; }
+.price-note a { color: var(--color-amber-light); text-decoration: underline; }
+.hero .price-note { margin-top: 1rem; }
