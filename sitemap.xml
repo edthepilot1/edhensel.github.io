@@ -2,66 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edhensel.com/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://edhensel.com/about.html</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://edhensel.com/book.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://edhensel.com/charts.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://edhensel.com/contact.html</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://edhensel.com/es/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/pt/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/de/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/ru/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/zh/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/ja/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/ko/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/hi/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/ta/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://edhensel.com/fr/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>

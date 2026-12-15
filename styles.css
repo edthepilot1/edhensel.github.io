@@ -647,3 +647,41 @@ h1, h2, h3, h4 {
 .charts-note { text-align: center; color: var(--color-brown-light); font-size: .98rem; max-width: 720px; margin: 2rem auto 0; }
 .chart-card .btn { align-self: flex-start; padding: .7rem 1.6rem; font-size: 1rem; }
 @media (max-width: 768px) { .charts-grid { grid-template-columns: 1fr; } .chart-card .btn { align-self: stretch; } }
+
+/* ========== Dec 2026: charts page, homepage charts band, email sign-up, 404 ========== */
+.charts-band { background: var(--color-white); border-bottom: 1px solid rgba(59,35,20,.08); padding: 2.25rem 0; }
+.charts-band__inner { display: flex; align-items: center; gap: 2rem; }
+.charts-band__thumbs { flex: 0 0 auto; display: flex; gap: .6rem; }
+.charts-band__thumbs img { width: 150px; height: auto; border: 1px solid rgba(59,35,20,.15); border-radius: 4px; box-shadow: 0 3px 10px rgba(59,35,20,.12); transition: transform var(--transition); }
+.charts-band__thumbs:hover img { transform: translateY(-2px); }
+.charts-band__text { flex: 1; }
+.charts-band__text h2 { font-size: clamp(1.3rem, 2.6vw, 1.6rem); margin-bottom: .3rem; }
+.charts-band__text p { color: var(--color-brown-light); max-width: 560px; }
+.charts-band .btn { flex: 0 0 auto; }
+.chart-feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; max-width: 1040px; margin: 0 auto 3.5rem; }
+.chart-feature:last-of-type { margin-bottom: 0; }
+.chart-feature__preview { display: block; border: 1px solid rgba(59,35,20,.12); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-md); transition: transform var(--transition); }
+.chart-feature__preview:hover, .chart-feature__preview:focus { transform: translateY(-3px); }
+.chart-feature__preview img { display: block; width: 100%; height: auto; }
+.chart-feature h2 { font-size: clamp(1.4rem, 2.8vw, 1.8rem); margin-bottom: .5rem; }
+.chart-feature p { color: var(--color-brown-light); margin-bottom: 1rem; }
+.chart-feature ol { margin: 0 0 1.4rem 1.2rem; }
+.chart-feature ol li { margin-bottom: .4rem; }
+.chart-feature__meta { font-size: .9rem; color: var(--color-brown-light); margin-top: .7rem; }
+.charts-intro { max-width: 760px; margin: 0 auto 3rem; text-align: center; font-size: 1.05rem; }
+.signup__inner { display: flex; align-items: center; gap: 2.5rem; max-width: 1000px; }
+.signup__text { flex: 1; }
+.signup__text h2 { font-size: clamp(1.4rem, 2.8vw, 1.8rem); margin-bottom: .5rem; }
+.signup__text p { color: var(--color-brown-light); }
+.signup__box { flex: 0 0 auto; width: 480px; max-width: 100%; text-align: center; }
+.signup__box iframe { display: block; width: 100%; height: 230px; border: 0; border-radius: var(--radius); background: var(--color-white); box-shadow: var(--shadow-md); }
+.signup__alt { font-size: .85rem; color: var(--color-brown-light); margin-top: .6rem; }
+.notfound { text-align: center; max-width: 640px; margin: 0 auto; }
+.notfound p { margin-bottom: 1.5rem; }
+.notfound .book-actions { justify-content: center; }
+@media (max-width: 900px) {
+  .charts-band__inner, .signup__inner { flex-direction: column; text-align: center; gap: 1.25rem; }
+  .charts-band__text p { margin: 0 auto; }
+  .chart-feature { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 480px) { .charts-band__thumbs img { width: 120px; } }

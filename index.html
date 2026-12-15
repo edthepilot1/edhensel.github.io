@@ -29,7 +29,7 @@
   <!-- Author -->
   <meta name="author" content="Ed Hensel">
 
-  <link rel="stylesheet" href="styles.css?v=20261105">
+  <link rel="stylesheet" href="styles.css?v=20261216">
 
   <!-- Structured Data: Book -->
   <script type="application/ld+json">
@@ -67,7 +67,9 @@
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="about.html">About Ed</a></li>
           <li><a href="book.html">The Book</a></li>
+          <li><a href="charts.html">Free Charts</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="book.html#languages">Languages</a></li>
         </ul>
       </nav>
     </div>
@@ -78,7 +80,7 @@
     <section class="hero">
       <div class="container hero-split">
         <div class="hero-cover">
-          <img src="book-cover-3d.png" alt="Book cover of A Map, Not a Mystery: What the Bible Really Says About the End Times by Ed Hensel" width="400" height="701">
+          <picture><source srcset="book-cover-3d.webp" type="image/webp"><img src="book-cover-3d.png" alt="Book cover of A Map, Not a Mystery: What the Bible Really Says About the End Times by Ed Hensel" width="400" height="701"></picture>
         </div>
         <div class="hero-text">
           <h1>A Map, Not a Mystery</h1>
@@ -106,6 +108,21 @@
           <p>The complete, unabridged audiobook is free to stream: 18 chapters, about nine hours. Listen on your commute, or share it with your small group.</p>
         </div>
         <a href="book.html#listen" class="btn">&#9654;&#xFE0E;&ensp;Start Listening</a>
+      </div>
+    </section>
+
+    <!-- ========== FREE STUDY CHARTS BAND ========== -->
+    <section class="charts-band" aria-labelledby="charts-band-title">
+      <div class="container charts-band__inner">
+        <a class="charts-band__thumbs" href="charts.html" tabindex="-1" aria-hidden="true">
+          <img src="charts/matthew-24-timeline.jpg" width="760" height="588" alt="" loading="lazy">
+          <img src="charts/thousand-years-timeline.jpg" width="760" height="588" alt="" loading="lazy">
+        </a>
+        <div class="charts-band__text">
+          <h2 id="charts-band-title">Free Study Charts</h2>
+          <p>Two printable timelines from the book: Matthew 24 fulfilled by AD&nbsp;70, and the thousand years of Revelation 20. Free to print and share with your church or small group.</p>
+        </div>
+        <a href="charts.html" class="btn">Get the Free Charts</a>
       </div>
     </section>
 
@@ -139,7 +156,7 @@
       <div class="container">
         <div class="author-teaser">
           <div class="author-teaser__img">
-            <img src="ed-hensel.jpg" alt="Ed Hensel, author of A Map, Not a Mystery" width="200" height="200">
+            <img src="ed-hensel-600.jpg" alt="Ed Hensel, author of A Map, Not a Mystery" width="600" height="424" loading="lazy">
           </div>
           <div class="author-teaser__text">
             <h2 id="about-teaser-title">About the Author</h2>
@@ -172,6 +189,20 @@
         </div>
       </div>
     </section>
+    <!-- ========== EMAIL SIGN-UP (Substack) ========== -->
+    <section class="section section--alt signup" id="newsletter" aria-labelledby="signup-title">
+      <div class="container signup__inner">
+        <div class="signup__text">
+          <h2 id="signup-title">Get New Articles by Email</h2>
+          <p>Ed writes about Bible prophecy and the end times, and shares new study resources like these charts. Sign up free through Substack and get each new article in your inbox. Unsubscribe any time.</p>
+        </div>
+        <div class="signup__box">
+          <iframe src="https://edhensel.substack.com/embed" title="Sign up for Ed Hensel's articles on Substack" width="480" height="230" loading="lazy" frameborder="0" scrolling="no"></iframe>
+          <p class="signup__alt">Form not showing? <a href="https://edhensel.substack.com/subscribe" rel="noopener" target="_blank">Sign up on Substack</a>.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ========== FOOTER ========== -->
@@ -187,6 +218,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Ed</a></li>
             <li><a href="book.html">The Book</a></li>
+          <li><a href="charts.html">Free Charts</a></li>
             <li><a href="contact.html">Contact</a></li>
             <li><a href="https://housechurchbook.com" target="_blank" rel="noopener">Vanessa's Book</a></li>
           </ul>
