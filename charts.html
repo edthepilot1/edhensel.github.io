@@ -22,10 +22,18 @@
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="author" content="Ed Hensel">
-  <link rel="stylesheet" href="styles.css?v=20261217">
+  <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+  <!-- ========== FREE KINDLE DAYS (site.js shows this until Dec 30, 2026, 11:59 PM Pacific, then hides it) ========== -->
+  <div class="promo-bar" id="kindle-free" hidden>
+    <div class="container promo-bar__inner">
+      <p id="kindle-free-text"><strong>The Kindle edition is free December 26&ndash;30.</strong> Mark your calendar and tell a friend.</p>
+      <a class="promo-bar__btn" id="kindle-free-btn" href="https://www.amazon.com/dp/B0HH268PF6" rel="noopener" target="_blank" hidden>Get it free on Amazon</a>
+    </div>
+  </div>
+
   <!-- ========== HEADER ========== -->
   <header class="site-header">
     <div class="nav-wrapper">
@@ -39,6 +47,7 @@
           <li><a href="about.html">About Ed</a></li>
           <li><a href="book.html">The Book</a></li>
           <li><a href="charts.html" aria-current="page">Free Charts</a></li>
+          <li><a href="articles.html">Articles</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="book.html#languages">Languages</a></li>
         </ul>
@@ -105,7 +114,7 @@
       <div class="container signup__inner">
         <div class="signup__text">
           <h2 id="signup-title">Get New Articles by Email</h2>
-          <p>Found the charts helpful? Subscribe free and each new article from Ed comes straight to your inbox: short, Scripture-first studies on Matthew 24, Revelation and the hope still to come, drawn from <em>A Map, Not a Mystery</em>. Unsubscribe any time.</p>
+          <p>Found the charts helpful? Subscribe free and each new article from Ed comes straight to your inbox: short, Scripture-first studies on Matthew 24, Revelation and the hope still to come, drawn from <em>A Map, Not a Mystery</em>. Or <a href="articles.html">read the articles so far</a>. Unsubscribe any time.</p>
         </div>
         <div class="signup__box">
           <iframe src="https://edhensel.substack.com/embed" title="Sign up for Ed Hensel's articles on Substack" width="480" height="230" loading="lazy" frameborder="0" scrolling="no"></iframe>
@@ -141,6 +150,7 @@
             <li><a href="about.html">About Ed</a></li>
             <li><a href="book.html">The Book</a></li>
           <li><a href="charts.html">Free Charts</a></li>
+          <li><a href="articles.html">Articles</a></li>
             <li><a href="contact.html">Contact</a></li>
             <li><a href="https://housechurchbook.com" target="_blank" rel="noopener">Vanessa's Book</a></li>
           </ul>
@@ -164,5 +174,6 @@
       });
     })();
   </script>
+  <script src="site.js?v=20261222"></script>
 </body>
 </html>

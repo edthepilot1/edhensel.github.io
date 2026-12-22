@@ -691,3 +691,38 @@ h1, h2, h3, h4 {
 .price-note { font-size: .88rem; color: rgba(253, 246, 236, .75); margin-top: .9rem; }
 .price-note a { color: var(--color-amber-light); text-decoration: underline; }
 .hero .price-note { margin-top: 1rem; }
+
+/* ========== Dec 22, 2026: trailer, free-Kindle bar, edition badge, articles, phone menu button ========== */
+[hidden] { display: none !important; }
+.nav-toggle { margin-left: auto; }
+.promo-bar { background: var(--color-amber-dark); color: var(--color-white); }
+.promo-bar__inner { display: flex; align-items: center; justify-content: center; gap: .6rem 1.4rem; flex-wrap: wrap; padding: .6rem 0; text-align: center; }
+.promo-bar p { margin: 0; line-height: 1.45; }
+.promo-bar__btn { display: inline-block; background: var(--color-white); color: var(--color-brown); font-weight: 700; padding: .35rem 1.1rem; border-radius: var(--radius); }
+.promo-bar__btn:hover, .promo-bar__btn:focus { background: var(--color-cream-dark); color: var(--color-brown); }
+.edition-badge { display: inline-block; background: #F4C454; color: var(--color-text); font-size: .85rem; font-weight: 700; letter-spacing: .03em; line-height: 1.3; padding: .35rem .8rem; border-radius: 4px; margin-bottom: .9rem; }
+.signup.section--alt + .speaking-cta { margin-top: 0; }
+.trailer { scroll-margin-top: 4.5rem; }
+.trailer-player { margin-bottom: 0; }
+.trailer-play { position: absolute; inset: 0; display: block; }
+.trailer-play img { width: 100%; height: 100%; object-fit: cover; }
+.trailer-play__icon { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: var(--color-amber); border: 3px solid var(--color-white); box-shadow: 0 6px 24px rgba(0,0,0,.45); transition: transform var(--transition), background var(--transition); }
+.trailer-play__icon::after { content: ""; position: absolute; left: 34px; top: 24px; border-style: solid; border-width: 19px 0 19px 31px; border-color: transparent transparent transparent var(--color-white); }
+.trailer-play:hover .trailer-play__icon, .trailer-play:focus-visible .trailer-play__icon { transform: scale(1.07); background: var(--color-amber-dark); }
+.trailer-play:focus-visible { outline: 4px solid var(--color-amber-light); outline-offset: -4px; }
+.new-chapters { max-width: 720px; margin: 2.5rem auto 0; background: var(--color-white); border-top: 4px solid var(--color-amber); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 1.75rem 2rem; }
+.new-chapters h3 { color: var(--color-amber-dark); font-size: 1.25rem; margin-bottom: .8rem; }
+.new-chapters ul { list-style: none; }
+.new-chapters li + li { margin-top: .7rem; }
+.article-list { list-style: none; max-width: 820px; margin: 0 auto; }
+.article-item + .article-item { margin-top: 1rem; }
+.article-item a { display: block; background: var(--color-white); border-left: 4px solid var(--color-amber); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 1.3rem 1.6rem; color: var(--color-text); transition: box-shadow var(--transition), transform var(--transition); }
+.article-item a:hover, .article-item a:focus-visible { box-shadow: var(--shadow-md); transform: translateY(-2px); color: var(--color-text); }
+.article-item time { font-size: .88rem; color: var(--color-brown-light); }
+.article-item h3 { font-size: 1.3rem; margin: .1rem 0 .3rem; }
+.article-item p { color: var(--color-brown-light); }
+.article-item__more { display: inline-block; margin-top: .5rem; font-weight: 700; color: var(--color-amber-dark); }
+.charts-note a, .signup__text p a { text-decoration: underline; }
+@media (max-width: 900px) { .main-nav ul { gap: 1.2rem; } }
+@media (max-width: 768px) { .main-nav ul { gap: 0; } .new-chapters { padding: 1.5rem 1.25rem; } }
+@media (max-width: 480px) { .trailer-play__icon { transform: scale(.72); } .trailer-play:hover .trailer-play__icon { transform: scale(.78); } .article-item a { padding: 1.1rem 1.15rem; } }

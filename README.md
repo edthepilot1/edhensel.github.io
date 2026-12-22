@@ -16,7 +16,11 @@ Official author website for Ed Hensel — author of *A Map, Not a Mystery: What 
 | `book.html` | Book detail page — showcase, description, "What You'll Discover", small-group note |
 | `contact.html` | Contact form and contact info |
 | `styles.css` | All site styling (single stylesheet, no build step) |
-| `book-cover.jpg` | Flat cover, 1000×1499 — **social sharing only** |
+| `book-cover.jpg` | Flat cover, 1000×1499 — structured data (JSON-LD) |
+| `share-image.jpg` | Wide 1200×630 picture for shared links (Open Graph and Twitter tags) |
+| `trailer-poster.jpg` | Still picture shown before the trailer plays |
+| `articles.html` | List of Substack articles; scheduled ones appear by date |
+| `site.js` | Free-Kindle banner, click-to-play trailer, article dates |
 | `book-cover-3d.png` | 3D mockup with transparent background — **on-page display only** |
 | `ed-hensel.jpg` | Author photo |
 | `favicon.svg` | Site icon |
@@ -33,7 +37,7 @@ These are easy to get wrong. Read before editing.
 ### Two cover images, two jobs
 
 - **`book-cover-3d.png`** is what visitors see on `index.html` and `book.html`. It has a transparent background, so it sits correctly on both the dark hero and lighter sections. Its drop shadow is baked into the image — **do not** add a CSS `box-shadow` or `border-radius` to it, or you'll get a rectangular shadow behind a non-rectangular book.
-- **`book-cover.jpg`** is the flat 1000×1499 portrait cover. It is referenced only by the Open Graph, Twitter Card, and JSON-LD tags. Social platforms expect a clean book-cover ratio; the 3D mockup crops badly in link previews. **Leave the meta tags pointing at the flat cover.**
+- **`book-cover.jpg`** is the flat 1000×1499 portrait cover, now used only in the JSON-LD data. Shared links use **`share-image.jpg`** (1200×630), changed December 22, 2026, because the tall cover was cropped in wide link previews.
 
 ### Cache-busting the stylesheet
 
